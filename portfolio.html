@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initinal-scale=1.0">
+        <title>Student portfolio</title>
+        <link rel="stylesheet"href="style.css">
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <!--Navbar-->
+        <header>
+            <nav class="navbar">
+                <div class="logo">My Portfolio</div>
+                <ul class="nav-links"id="nav-links">
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#skills">skills</a></li>
+                    <li><a href="#contact">contact</a></li>
+
+                </ul>
+                <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+            </nav>
+        </header>
+        <!--hero section-->
+        <section id="home"class="hero">
+            <div class="hero-content">
+                <h1>Hello,i'm<span>thilaga</span></h1>
+                <p>a passionate student learning web development</p>
+                <a href="#skills"
+                class="btn">view my work</a>
+            </div>
+        </section>
+        <!--about section-->
+        <section id="about"class="about">
+            <h2>About Me</h2>
+            <div class="about-content"></div>
+                <p>Hello! I am computer science student passionate about web development,programing,and design.i love learning new technologies and building creative project.                    
+                </p>
+            </div>
+        </section>
+        <!--skills section-->
+        <section id="Skills"class="skilss">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-card">
+                    <h3>basic skills</h3>
+                    <p>A simple responsive website.</p>
+                </div>
+                <div class="skills-card">
+                    <h3>program language skills</h3>
+                    <p>python-based quiz app.</p>
+                </div>
+            </div>
+            </section>
+        <!--contact section-->
+            <sectiom id="contact"class="contact">
+                <h2>Contact Me</h2>
+                <from id="contact-from">
+                    <input type="text" id="name" placeholder="your name"required>
+                    <input type="email" id="email" placeholder="your email"required>
+                    <textarea id="message"placeholder="your message"required></textarea>
+                    <button type="submit">send</button>
+                </from>
+                <p id="from-status"></p>
+        </section>
+        <footer>
+            <p> & cpoy;2025 Thilaga|All rights reserved</p>
+        </footer>
+    </body>
+</html>

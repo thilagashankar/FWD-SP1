@@ -1,0 +1,143 @@
+/*General Styles*/
+body{
+    margin:2;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+header{
+    background:#333;
+    color:white;
+    padding:10px 20px;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links {
+    list-style:none;
+    display:flex;
+}
+.nav-links li{
+    margin:0 10px ;
+}
+.nav-liks a{
+    background-color:rgb(15, 130, 230);
+    text-decoration:underline;
+}
+.menu-toggle{
+    display:none;
+    font-size:100pxx;
+    cursor:point;
+}
+/*Hero section*/
+.hero{
+    background-color:rgb(10, 241, 179) ;
+    color: rgb(111, 62, 67);
+    text-align:center;
+    padding: 40px 20px;
+}
+.hero h1 span{
+    color:yellow;
+
+}
+.btn{
+    background:white;
+    color:#1e9e4b;
+    padding: 10px 20px;text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 5px;
+}
+/*About section*/
+.about{
+    padding:40px 20px;
+    text-align: center;
+}
+.about-content{
+    display: flex;
+    flex-wrap:wrap ;
+    justify-content: center;
+    align-items: center;
+}
+.about-content img{
+    max-width: 150px;
+    border-radius:50% ;
+    margin:20px;
+     align-items: center;
+}
+/*skills section*/
+.skills{
+    padding:40px 20px;
+    background-color: wheat;
+    text-align: center;
+}
+.skills-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap:30px;
+}
+.skills-card{
+    background-color: rgb(223, 95, 206);
+    padding: 20px;
+    border-radius: 10px;
+    transition:transform o.3s ;
+}
+.skills-card:hover{
+    transform:scale(1.05);
+}
+
+/*contact section*/
+.contact{
+    padding: 40px 20px;
+    text-align: none;
+}
+.from{
+    max-width: 40px;
+    margin: auto;
+}
+input,textarea{
+    width:50% ;
+    padding: 10px;
+    margin:10px 0 ;
+}
+button{
+    background-color: #4facfe;
+    color:white;
+    border:#4facfe;
+    padding: 10px;
+    width:50%;
+    cursor: pointer;
+}
+
+
+button:hover{
+    background:#00c6ff;
+    
+}
+
+/*footer*/
+footer{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align:center;
+}
+/*Responsive Navbar*/
+@media screen and (max-width:768px){
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position:absolute;
+        top:60px;
+        right:0;
+        width:200px;
+    }
+    .nav-links.show{
+        display:flex;
+    }
+    .menu-toggle{
+        display:block;
+    }
+}
